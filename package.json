@@ -1,27 +1,20 @@
 {
-  "name": "websote",
+  "name": "sreyas-portfolio",
+  "private": true,
   "version": "1.0.0",
-  "description": "",
-  "main": "script.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/psreyas09/psreyas09.github.io.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/psreyas09/psreyas09.github.io/issues"
-  },
-  "homepage": "https://github.com/psreyas09/psreyas09.github.io#readme",
   "dependencies": {
-    "@vercel/analytics": "^1.5.0",
-    "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "nodemailer": "^7.0.3"
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
   }
 }
