@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { featuredProject, projects } from '../data/projects';
+import { profile } from '../data/profile';
 
 export default function ProjectSection() {
   return (
@@ -83,6 +84,21 @@ export default function ProjectSection() {
               </article>
             ))}
           </div>
+
+          <p className="tech-line" style={{ marginTop: '1.5rem' }}>
+            Environment:{' '}
+            <a
+              href={profile.dotfiles}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+              style={{ fontSize: 'inherit' }}
+            >
+              <span>dotfiles</span>
+              <ArrowUpRight size={12} aria-hidden="true" />
+            </a>{' '}
+            — Niri &amp; Linux desktop configuration.
+          </p>
         </div>
       </div>
     </section>
