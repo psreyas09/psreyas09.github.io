@@ -4,7 +4,7 @@ import { profile } from '../data/profile';
 
 const CLONE_CMD = 'git clone https://github.com/psreyas09/dotfiles';
 const WHOAMI_CMD = 'whoami';
-const DEFAULT_DESC = 'A desktop environment I build and use daily — ~200 commits.';
+const DEFAULT_DESC = 'A desktop environment I build and use daily.';
 
 const MODULES = [
   { id: 'settings-app', label: 'settings-app/', desc: 'Custom GTK4/Libadwaita settings application' },
