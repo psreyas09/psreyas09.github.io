@@ -17,9 +17,12 @@ export default function ProjectSection() {
           {/* Featured Project */}
           <article className="featured-project" aria-labelledby="featured-project-title">
             <div className="featured-header">
-              <h3 id="featured-project-title" className="featured-title">
-                {featuredProject.name}
-              </h3>
+              <div className="project-row-title-line">
+                <span className="project-row-num">{featuredProject.number}</span>
+                <h3 id="featured-project-title" className="featured-title">
+                  {featuredProject.name}
+                </h3>
+              </div>
               <span className="status-tag">{featuredProject.status}</span>
             </div>
 

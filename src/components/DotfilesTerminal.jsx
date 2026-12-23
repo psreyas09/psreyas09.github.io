@@ -85,7 +85,7 @@ export default function DotfilesTerminal() {
   return (
     <div ref={containerRef} className="dotfiles-block">
       <div className="project-row-head-inline">
-        <span className="project-row-num">05</span>
+        <span className="project-row-num">06</span>
         <div className="project-row-title-line">
           <h3 className="project-row-title">Dotfiles — Fedora + Niri setup</h3>
           <span className="project-row-status">Daily Driver</span>

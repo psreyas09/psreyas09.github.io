@@ -1,5 +1,6 @@
 export const featuredProject = {
   id: 'ieee-benefits',
+  number: '01',
   name: 'IEEE Opportunity Tracker',
   status: 'Live · Official Team',
   outcome: 'Tracks opportunities across 39 IEEE Societies and 8 Technical Councils; led to selection for the official benefits.students.ieee.org engineering team.',
@@ -18,7 +19,7 @@ export const featuredProject = {
 export const projects = [
   {
     id: 'classdesk',
-    number: '01',
+    number: '02',
     name: 'ClassDesk',
     status: 'Deployed',
     summary: 'Classroom web app for tracking active assignments, records, forms, and anonymous student queries with 4-day post-deadline auto-expiry.',
@@ -31,7 +32,7 @@ export const projects = [
   },
   {
     id: 'myosa-v2',
-    number: '02',
+    number: '03',
     name: 'MYOSA v2',
     status: 'Hardware',
     summary: 'ESP32 vibration and sway monitor sampling an MPU6050 IMU at 100 Hz with FreeRTOS, dual-rate Radix-2 FFT analysis, OLED telemetry, and relay/buzzer alerts.',
@@ -41,7 +42,7 @@ export const projects = [
   },
   {
     id: 'acadsync',
-    number: '03',
+    number: '04',
     name: 'AcadSync',
     status: 'Desktop',
     summary: 'Java Swing application that generates clash-free academic timetables respecting faculty availability, room capacity, and weekly subject loads.',
@@ -51,7 +52,7 @@ export const projects = [
   },
   {
     id: 'neethi',
-    number: '04',
+    number: '05',
     name: 'Neethi',
     status: 'Prototype',
     summary: 'Experimental legal retrieval interface exploring Indian case search and plain-language explanations of statutes. Not legal advice.',
