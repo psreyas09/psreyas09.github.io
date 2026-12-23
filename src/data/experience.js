@@ -35,8 +35,8 @@ export const roles = [
       'Co-leading student branch hardware and sensors initiatives; coordinated design and logistics for IEEE RAICS 2025 at Maker Village, Kochi.',
   },
   {
-    period: '2025 – 2026',
-    role: 'Media Lead',
+    period: 'Previous (2025 – Feb 2026)',
+    role: 'Former Media Lead',
     organization: 'IEEE Student Branch, LBSCEK',
     description:
       'Led branch visual communication and media coordination, including Crescita 3.0 (Feb 2026).',
