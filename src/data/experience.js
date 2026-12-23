@@ -20,11 +20,25 @@ export const internships = [
 
 export const roles = [
   {
-    period: '2026 – Present',
+    period: 'Aug 2026 – Present',
     role: 'Developer',
     organization: 'IEEE MGA SAC Industrial Relations',
     description:
-      'Engineering work on the global IEEE student benefits platform and website support for Rising Stars 2026.',
+      'Developer with IEEE MGA SAC Industrial Relations, connecting students with industry opportunities and partnerships.',
+  },
+  {
+    period: 'Mar 2026 – Oct 2026',
+    role: 'Volunteer, Students Hub Project',
+    organization: 'IEEE MGA',
+    description:
+      'Engineering work on the global IEEE student benefits platform (benefits.students.ieee.org).',
+  },
+  {
+    period: 'Apr 2026 – Aug 2026',
+    role: 'Website Subcommittee Member',
+    organization: 'IEEE Rising Stars',
+    description:
+      'Website support for the IEEE Rising Stars conference.',
   },
   {
     period: '2025 – Present',
