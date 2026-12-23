@@ -8,11 +8,11 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/psreyas09',
   resumeUrl: '/Sreyas_P_Resume.pdf',
   hero: {
-    headline: 'I build practical web tools, applied ML pipelines, and ESP32 firmware.',
+    headline: 'I ship web tools people use, ML pipelines that run, and firmware for real hardware.',
     sub: 'Computer Science student at LBS College of Engineering, Kasaragod.',
   },
   about:
-    'I’m a third-year B.Tech CSE student in Kerala who learns best by shipping things people actually use — from an IEEE opportunity aggregator to classroom utilities, sensor-signal ML pipelines, and real-time microcontroller firmware. I care about clean engineering fundamentals across both software and hardware.',
+    'CSE student at LBS College of Engineering, Kasaragod. I learn by shipping things people actually use, and I care about the full path — from database to device. Off the clock, I tinker with Linux and volunteer with IEEE.',
   education: {
     period: '2024 – 2028',
     degree: 'B.Tech in Computer Science and Engineering',
