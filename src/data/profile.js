@@ -4,6 +4,7 @@ export const profile = {
   location: 'Kasaragod, Kerala',
   email: 'psreyas09@gmail.com',
   github: 'https://github.com/psreyas09',
+  dotfiles: 'https://github.com/psreyas09/dotfiles',
   linkedin: 'https://www.linkedin.com/in/psreyas09',
   resumeUrl: '/Sreyas_P_Resume.pdf',
   hero: {

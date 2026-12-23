@@ -29,6 +29,15 @@ export default function Contact() {
             <ArrowUpRight size={14} aria-hidden="true" />
           </a>
           <a
+            href={profile.dotfiles}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-link"
+          >
+            <span>Dotfiles</span>
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+          <a
             href={profile.linkedin}
             target="_blank"
             rel="noopener noreferrer"
