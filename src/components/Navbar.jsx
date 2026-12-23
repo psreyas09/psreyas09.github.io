@@ -7,7 +7,7 @@ const navItems = [
   { href: '#about', label: 'About' },
   { href: '#work', label: 'Work' },
   { href: '#experience', label: 'Experience' },
-  { href: '#certificates', label: 'Certificates' },
+  { href: '#recognition', label: 'Recognition' },
   { href: '#contact', label: 'Contact' },
 ];
 

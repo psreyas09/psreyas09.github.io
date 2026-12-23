@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import { profile } from '../data/profile';
 
 export default function Contact() {
@@ -12,48 +12,39 @@ export default function Contact() {
           </h2>
         </div>
 
-        <div>
-          <p className="contact-heading">Have something interesting in mind? Let’s talk.</p>
-          <p className="contact-copy">
-            Always happy to chat about web projects, open-source contributions, embedded experiments, or student
-            collaborations.
-          </p>
-
-          <div className="contact-list">
-            {profile.email && (
-              <a href={`mailto:${profile.email}`} className="contact-item">
-                <span className="contact-label">Email</span>
-                <span className="contact-value">
-                  {profile.email}
-                  <ArrowUpRight size={15} aria-hidden="true" />
-                </span>
-              </a>
-            )}
-            <a
-              href={profile.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contact-item"
-            >
-              <span className="contact-label">GitHub</span>
-              <span className="contact-value">
-                github.com/psreyas09
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </span>
+        <div className="contact-inline-row">
+          {profile.email && (
+            <a href={`mailto:${profile.email}`} className="hero-link">
+              <span>{profile.email}</span>
+              <ArrowUpRight size={14} aria-hidden="true" />
             </a>
-            <a
-              href={profile.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contact-item"
-            >
-              <span className="contact-label">LinkedIn</span>
-              <span className="contact-value">
-                linkedin.com/in/psreyas09
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </span>
-            </a>
-          </div>
+          )}
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-link"
+          >
+            <span>GitHub</span>
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-link"
+          >
+            <span>LinkedIn</span>
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+          <a
+            href={profile.resumeUrl}
+            download="Sreyas_P_Resume.pdf"
+            className="hero-link"
+          >
+            <Download size={14} aria-hidden="true" />
+            <span>Résumé</span>
+          </a>
         </div>
       </div>
     </section>

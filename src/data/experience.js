@@ -2,86 +2,43 @@ export const internships = [
   {
     period: 'Jun 2026',
     role: 'AI/ML Intern',
-    organization: 'Digital University of Kerala (KUDSIT)',
-    description: 'Worked on soil parameter prediction — estimating nitrate concentration from sensor signals (June 6–29, 2026).',
+    organization: 'Digital University of Kerala',
     highlights: [
-      'Built a two-stage pipeline combining an XGBoost classifier and Random Forest regressor to detect chemical presence and estimate PPM concentrations.',
-      'Used Isolation Forest to filter noisy or distorted sensor telemetry prior to prediction.',
-      'Evaluated generalization across sensor batches using GroupKFold cross-validation to prevent data leakage.',
-      'Explored GAN-generated synthetic telemetry for rare concentration bands and hyperparameter tuning with GridSearch.',
+      'Built a two-stage pipeline (XGBoost classifier + Random Forest regressor) to detect nitrate presence and predict PPM concentrations from sensor signals.',
+      'Filtered noisy telemetry with Isolation Forest, validated generalization using GroupKFold across sensor batches, and synthesized rare bands with GANs.',
     ],
   },
   {
     period: 'Mar – Apr 2025',
     role: 'Front-End Development Intern',
     organization: 'Cognifyz Technologies',
-    description: 'Remote front-end development internship completing UI implementation and responsive web tasks.',
-    highlights: [],
+    highlights: [
+      'Implemented responsive web interfaces and interactive UI tasks using HTML, CSS, and JavaScript.',
+      'Collaborated remotely on front-end layout consistency, form states, and cross-device testing.',
+    ],
   },
 ];
 
-export const leadership = [
+export const roles = [
   {
-    period: 'Current',
-    role: 'Project Coordinator',
-    organization: 'IEEE Sensors Council Kerala Chapter',
-    description: 'Supporting student project coordination and chapter-level technical activities.',
-  },
-  {
-    period: 'Current',
-    role: 'Vice Chair',
-    organization: 'IEEE SBC Sensors Council, LBSCEK',
-    description: 'Co-leading student branch chapter activities around sensors, hardware, and embedded systems.',
-  },
-  {
-    period: 'Ongoing',
+    period: '2026 – Present',
     role: 'Developer',
     organization: 'IEEE MGA SAC Industrial Relations',
-    description: 'Selected to contribute to the official IEEE Benefits platform engineering team following work on IEEE Opportunity Tracker.',
+    description:
+      'Contributing to the official IEEE Benefits platform engineering team and website subteam support for Rising Stars 2026.',
   },
   {
-    period: 'Previous',
-    role: 'Media Lead / Coordinator',
+    period: '2025 – Present',
+    role: 'Vice Chair & Kerala Chapter Project Coordinator',
+    organization: 'IEEE Sensors Council (SBC LBSCEK & Kerala Chapter)',
+    description:
+      'Co-leading student branch hardware and sensors initiatives; coordinated design and logistics for IEEE RAICS 2025 at Maker Village, Kochi.',
+  },
+  {
+    period: '2025 – 2026',
+    role: 'Media Lead',
     organization: 'IEEE Student Branch, LBSCEK',
-    description: 'Handled media coordination and visual communication for branch initiatives including Crescita 3.0.',
-  },
-  {
-    period: 'Previous',
-    role: 'Design Lead',
-    organization: 'FOSS Activities, LBSCEK',
-    description: 'Contributed design work for open-source student community events and outreach.',
-  },
-];
-
-export const eventParticipation = [
-  {
-    name: 'RAICS 2025',
-    role: 'Coordinator & design contributions',
-    detail: 'IEEE Kerala Section conference at Maker Village, Kalamassery, Kochi (Nov 20–23, 2025).',
-  },
-  {
-    name: 'Rising Stars 2026',
-    role: 'Website subteam',
-    detail: 'Built event web support and the attendee flyer generator tool.',
-  },
-  {
-    name: 'IEEE APSCON 2026',
-    role: 'Attendee',
-    detail: 'IEEE Applied Sensing Conference, New Delhi (Feb 23–25, 2026).',
-  },
-  {
-    name: 'MAPCON & IEEE MGA SAC Project Student Hub',
-    role: 'Volunteering',
-    detail: 'Venue volunteering for MAPCON and student hub support (exact dates pending review).',
-  },
-  {
-    name: 'IEDC Summit 2025',
-    role: 'Volunteer',
-    detail: '10th edition organized by KSUM, hosted by LBSCEK and Central University of Kerala.',
-  },
-  {
-    name: 'Crescita 3.0 (IEEE SB LBSCEK)',
-    role: 'Volunteer & Media Lead',
-    detail: 'Flagship branch technical event held Feb 6–8, 2026 at LBSCEK.',
+    description:
+      'Led branch visual communication and media coordination, including Crescita 3.0 (Feb 2026).',
   },
 ];

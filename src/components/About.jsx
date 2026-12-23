@@ -10,38 +10,19 @@ export default function About() {
           <h2 id="about-heading" className="section-title">
             About
           </h2>
-          <p className="section-note">Background and the tools I actually use or am currently learning.</p>
         </div>
 
         <div>
-          <div className="about-prose">
-            {profile.about.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
-          </div>
+          <p className="about-summary">{profile.about}</p>
 
-          <div className="skills-ledger" aria-label="Technical background by category">
+          <div className="skills-ledger" aria-label="Core skills">
             {skillGroups.map((group) => (
               <div className="skill-row" key={group.category}>
                 <div className="skill-category">{group.category}</div>
-                <div className="skill-groups">
-                  <div className="skill-line">
-                    <span className="skill-tier">used</span>
-                    {group.used.join(', ')}
-                  </div>
-                  {group.exploring.length > 0 && (
-                    <div className="skill-line">
-                      <span className="skill-tier">exploring</span>
-                      {group.exploring.join(', ')}
-                    </div>
-                  )}
-                </div>
+                <div className="skill-line">{group.items.join(' · ')}</div>
               </div>
             ))}
           </div>
-          <p className="skill-legend">
-            Separated into tools used in coursework/projects vs. areas currently being explored — no arbitrary percentages.
-          </p>
         </div>
       </div>
     </section>
