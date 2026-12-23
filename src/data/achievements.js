@@ -12,12 +12,6 @@ export const recognition = [
     year: '2025',
   },
   {
-    title: 'YIP 9.0 — Idea Submission Recognition',
-    detail: 'Young Innovators Programme 9.0',
-    issuer: 'K-DISC, Government of Kerala',
-    year: '2025',
-  },
-  {
     title: 'Problem Solving Through Programming in C (Elite)',
     detail: '12-week course certification',
     issuer: 'NPTEL, IIT Kharagpur',
