@@ -1,4 +1,4 @@
-import { recognition } from '../data/achievements';
+import { recognition, secondaryRecognition } from '../data/achievements';
 
 export default function Certificates() {
   return (
@@ -11,17 +11,26 @@ export default function Certificates() {
           </h2>
         </div>
 
-        <div className="recognition-table" role="list">
-          {recognition.map((item) => (
-            <div className="recognition-row" role="listitem" key={`${item.title}-${item.year}`}>
-              <div className="cert-title">
-                {item.title}
-                <span className="cert-sub">{item.detail}</span>
+        <div>
+          <div className="recognition-table" role="list">
+            {recognition.map((item) => (
+              <div className="recognition-row" role="listitem" key={`${item.title}-${item.year}`}>
+                <div className="cert-title">
+                  {item.title}
+                  <span className="cert-sub">{item.detail}</span>
+                </div>
+                <div className="cert-issuer">{item.issuer}</div>
+                <div className="cert-year">{item.year}</div>
               </div>
-              <div className="cert-issuer">{item.issuer}</div>
-              <div className="cert-year">{item.year}</div>
-            </div>
-          ))}
+            ))}
+          </div>
+
+          <p className="recognition-secondary">
+            Also:{' '}
+            {secondaryRecognition
+              .map((item) => `${item.title} (${item.issuer}, ${item.year})`)
+              .join(' · ')}
+          </p>
         </div>
       </div>
     </section>

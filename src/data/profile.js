@@ -12,7 +12,7 @@ export const profile = {
     sub: 'Computer Science student at LBS College of Engineering, Kasaragod.',
   },
   about:
-    'I’m a third-year B.Tech CSE student in Kerala who learns best by shipping things people actually use — from an IEEE opportunity aggregator adopted by the global student benefits team to classroom utilities, sensor-signal ML pipelines, and real-time microcontroller firmware. I care about clean engineering fundamentals across both software and hardware.',
+    'I’m a third-year B.Tech CSE student in Kerala who learns best by shipping things people actually use — from an IEEE opportunity aggregator to classroom utilities, sensor-signal ML pipelines, and real-time microcontroller firmware. I care about clean engineering fundamentals across both software and hardware.',
   education: {
     period: '2024 – 2028',
     degree: 'B.Tech in Computer Science and Engineering',

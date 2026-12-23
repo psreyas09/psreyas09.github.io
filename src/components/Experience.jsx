@@ -22,11 +22,14 @@ export default function Experience() {
                 <div>
                   <h4 className="timeline-role">{item.role}</h4>
                   <p className="timeline-org">{item.organization}</p>
-                  <ul className="timeline-bullets">
-                    {item.highlights.map((bullet, idx) => (
-                      <li key={idx}>{bullet}</li>
-                    ))}
-                  </ul>
+                  {item.description && <p className="timeline-desc">{item.description}</p>}
+                  {item.highlights.length > 0 && (
+                    <ul className="timeline-bullets">
+                      {item.highlights.map((bullet, idx) => (
+                        <li key={idx}>{bullet}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </article>
             ))}

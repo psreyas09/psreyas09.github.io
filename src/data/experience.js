@@ -1,8 +1,8 @@
 export const internships = [
   {
-    period: 'Jun 2026',
+    period: '6–29 June 2026',
     role: 'AI/ML Intern',
-    organization: 'Digital University of Kerala',
+    organization: 'Digital University Kerala',
     highlights: [
       'Built a two-stage pipeline (XGBoost classifier + Random Forest regressor) to detect nitrate presence and predict PPM concentrations from sensor signals.',
       'Filtered noisy telemetry with Isolation Forest, validated generalization using GroupKFold across sensor batches, and synthesized rare bands with GANs.',
@@ -12,10 +12,9 @@ export const internships = [
     period: 'Mar – Apr 2025',
     role: 'Front-End Development Intern',
     organization: 'Cognifyz Technologies',
-    highlights: [
-      'Implemented responsive web interfaces and interactive UI tasks using HTML, CSS, and JavaScript.',
-      'Collaborated remotely on front-end layout consistency, form states, and cross-device testing.',
-    ],
+    description:
+      'Completed assigned front-end web development tasks remotely using HTML, CSS, and JavaScript.',
+    highlights: [],
   },
 ];
 
@@ -25,7 +24,7 @@ export const roles = [
     role: 'Developer',
     organization: 'IEEE MGA SAC Industrial Relations',
     description:
-      'Contributing to the official IEEE Benefits platform engineering team and website subteam support for Rising Stars 2026.',
+      'Engineering work on the global IEEE student benefits platform and website support for Rising Stars 2026.',
   },
   {
     period: '2025 – Present',

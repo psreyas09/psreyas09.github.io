@@ -23,15 +23,16 @@ export const recognition = [
     issuer: 'OpenEDG C++ Institute',
     year: '2025',
   },
+];
+
+export const secondaryRecognition = [
   {
     title: 'Microsoft Security Essentials',
-    detail: 'Professional Certificate',
     issuer: 'Microsoft & LinkedIn',
     year: '2025',
   },
   {
     title: 'Google Student Ambassador Program',
-    detail: 'Selected campus participant (Gemini / Communique)',
     issuer: 'Google',
     year: '2025',
   },
